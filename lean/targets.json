@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "4c2074468d9034d91b8668ed7ab9f087c6bcbe727b95358d5f37f5f261dcf20e",
-      "source": {
-        "revision": "a173c3739e13dd8de47f0271b3281d5403b73f04",
-        "path": "README.md",
-        "sha256": "05e0df97cb16a84ff03d7542fcb6f60b75fd804c58fcc355541f62d0399837fa",
-        "authors": [
-          "Paul Erdős",
-          "George Szekeres"
-        ],
-        "locator": "Introduction, printed page 463, question (1). First Proof, printed pages 464–466. Second Proof, printed pages 467–470, with the polygon argument on pages 469–470.",
-        "prior_credit": "Esther Klein posed the threshold question and proved the five-point quadrilateral theorem. Paul Erdős and George Szekeres recorded the question and gave two proofs of existence in their 1935 paper."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $n \\ge 3$, there is a finite threshold $N$ such that every set of at least $N$ points in the real plane in general position contains $n$ points that are the vertices of a convex $n$-gon.",
@@ -36,7 +23,44 @@
           "title": "埃尔德什–塞凯赖什凸多边形定理（阈值存在性）",
           "value": "这一命题刻画了对每个边数都成立的统一保证，并明确给出一般位置和凸包顶点条件。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "n 为三时整个三点非共线输入可作三角形。任何 N 小于 n 都会遇到合格的小点集而失败。原刊允许凸多边形连续顶点共线的约定在一般位置下与当前凸包顶点条件相合。",
+        "correspondence": {
+          "conclusion": "任一合格输入含恰好 n 个点的子集，所选各点是其凸包顶点。它们按边界顺序组成凸 n 边形。",
+          "correspondence": "正文的至少 N 与 Lean 的恰好 N 在任意给定阈值下等价。有限抽取 N 点继承一般位置，所得 Q 传回原集合，反方向取恰等 N。整数限制 n 至少三与 Lean 自然数加同一限制等价。",
+          "definitions": "平面用二维实欧氏空间，有限点集用 Finset。无三点共线逐点展开，凸位置由每一点都在其余点凸包之外刻画。",
+          "hypotheses": "边数至少三。对给定边数先选有限阈值，再对达到阈值且无三点共线的输入求证。原文第 463 页五点问题和两套几何论证给出一般位置语境。",
+          "reviewer": "site-review-ob4dCOa3BzO073xU85Hox-Kz2VkxPx8FOnZq2chSUvs",
+          "scope": "第（1）问的全部边数均由冻结命题覆盖。第（2）问及第 464 页最小阈值的指数公式另有各自的判定内容。Xu 的匹配声明建立冻结命题的正向结论。",
+          "source_statement": "Numdam 的 Compositio Mathematica 第 2 卷（1935）原刊扫描，印本第 463 页即 PDF 第 2 页。引言第（1）问为 “(1) does the number N corresponding to n exist?” 作者紧接着说明给出两个肯定答案的证明。"
+        },
+        "dependencies": "冻结声明只导入 Mathlib，Plane 是局部定义，所有变量在命题内绑定。纸面存在性分别来自有限 Ramsey 与杯帽递推。外部 Solution 经 Blueprint107 连接实际证明模块。",
+        "domains": "外层为 ℕ 上的 n 和 N。P、Q 是实二维欧氏空间的有限点集，三点共线和删点后的凸包都用同一实标量域。",
+        "evidence": {
+          "audit_sha256": "eea88843397025c7990a5d17668e0ce557aa8e984db7f900a7fcc87c280cd9cf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0f1e8a5f970e88b7e243f3a6f55f9354028e710dcde0afae60866f6f391bd923"
+        },
+        "nonvacuity": "任取 N 个不同实参数 t，用 (t,t²) 构成精确基数为 N 的一般位置点集。阈值前提可实现，见证基数也给出 N 至少 n 的必要性。",
+        "preparer": "site-publication-a173c3739e13dd8de47f0271b3281d5403b73f04",
+        "reviewer": "site-review-ob4dCOa3BzO073xU85Hox-Kz2VkxPx8FOnZq2chSUvs",
+        "source_sha256": "05e0df97cb16a84ff03d7542fcb6f60b75fd804c58fcc355541f62d0399837fa",
+        "target_digest": "4c2074468d9034d91b8668ed7ab9f087c6bcbe727b95358d5f37f5f261dcf20e"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "George Szekeres"
+        ],
+        "locator": "Introduction, printed page 463, question (1). First Proof, printed pages 464–466. Second Proof, printed pages 467–470, with the polygon argument on pages 469–470.",
+        "path": "README.md",
+        "prior_credit": "Esther Klein posed the threshold question and proved the five-point quadrilateral theorem. Paul Erdős and George Szekeres recorded the question and gave two proofs of existence in their 1935 paper.",
+        "revision": "a173c3739e13dd8de47f0271b3281d5403b73f04",
+        "sha256": "05e0df97cb16a84ff03d7542fcb6f60b75fd804c58fcc355541f62d0399837fa"
+      },
+      "state": "ready",
+      "target_digest": "4c2074468d9034d91b8668ed7ab9f087c6bcbe727b95358d5f37f5f261dcf20e"
     }
   }
 }
