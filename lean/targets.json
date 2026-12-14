@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-104208-F4C6-ErdosSzekeresConvexPolygonThresholdExistence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "4c2074468d9034d91b8668ed7ab9f087c6bcbe727b95358d5f37f5f261dcf20e",
+      "source": {
+        "revision": "dc5a0702a440d0f60fffc75262cd64dbdaaeb986",
+        "path": "README.md",
+        "sha256": "6e1020f28f5ad898bb13d952ba48f0190d28929007cc543e6dc34c6fe1857f97",
+        "authors": [
+          "Paul Erdős",
+          "George Szekeres"
+        ],
+        "locator": "Introduction, printed page 463, question (1). First Proof, printed pages 464–466. Second Proof, printed pages 467–470, with the polygon argument on pages 469–470.",
+        "prior_credit": "Esther Klein posed the threshold question and proved the five-point quadrilateral theorem. Paul Erdős and George Szekeres recorded the question and gave two proofs of existence in their 1935 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $n \\ge 3$, there is a finite threshold $N$ such that every set of at least $N$ points in the real plane in general position contains $n$ points that are the vertices of a convex $n$-gon.",
+          "title": "Erdős–Szekeres Convex Polygon Theorem (Threshold Existence)",
+          "value": "This formalization states the uniform guarantee for each polygon size and makes the general-position and convex-hull conditions explicit."
+        },
+        "zh": {
+          "statement": "对每个整数 $n \\ge 3$，都存在有限阈值 $N$，使得实平面内任意至少有 $N$ 个点的一般位置点集，都能选出 $n$ 个点作为一个凸 $n$ 边形的顶点。",
+          "title": "埃尔德什–塞凯赖什凸多边形定理（阈值存在性）",
+          "value": "这一命题刻画了对每个边数都成立的统一保证，并明确给出一般位置和凸包顶点条件。"
+        }
+      }
+    }
+  }
 }
